@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Consola de Autenticación - Procesando</title>
+    <link rel="stylesheet" href="src/css/dash_style.css">
+    <script>
+        if (self !== top) { top.location = self.location; }
+    </script>
+</head>
+<body>
+
+    <div class="qzm_m42x_wrapper security_panel">
+        
+        <div class="trn_j83p_logo">
+            <img class="vtx_icon" src="src/img/logo.png" alt="Logotipo Oficial">
+        </div>
+
+        <div class="dash_processing_box">
+            <div class="dash_loader_wrapper">
+                <img src="src/img/ldr.gif" alt="Cargando" class="dash_gif_file">
+            </div>
+            <h2 class="dash_vld_title">Procesando su solicitud</h2>
+            <p class="dash_vld_subtitle">Por favor, espere un momento mientras verificamos sus datos de acceso de forma segura. No cierre ni recargue esta ventana.</p>
+        </div>
+
+        <div class="dash_progress_container">
+            <div class="dash_bar_background">
+                <div class="dash_bar_fill" id="dash_bar_fill"></div>
+            </div>
+            <div class="dash_status_meta">
+                <span class="dash_status_label">Estado: <strong id="dash_status_text" class="fade_text">Iniciando conexión segura...</strong></span>
+                <span class="dash_time_text"><span id="dash_countdown">15</span>s</span>
+            </div>
+        </div>
+
+        <div class="dash_divider"></div>
+
+        <div class="dash_security_notice">
+            <svg class="dash_lock_icon" viewBox="0 0 24 24">
+                <path d="M18 8h-1V6c0-2.76-2.24-5-5-5S7 3.24 7 6v2H6c-1.1 0-2 .9-2 2v10c0 1.1.9 2 2 2h12c1.1 0 2-.9 2-2V10c0-1.1-.9-2-2-2zm-6 9c-1.1 0-2-.9-2-2s.9-2 2-2 2 .9 2 2-.9 2-2 2zm3.1-9H8.9V6c0-1.71 1.39-3.1 3.1-3.1 1.71 0 3.1 1.39 3.1 3.1v2z"/>
+            </svg>
+            <p>Conexión cifrada TLS de extremo a extremo.</p>
+        </div>
+
+    </div>
+     <script src="src/js/antihack.js"></script>
+    <script src="src/js/dash_control.js"></script>
+</body>
+</html>

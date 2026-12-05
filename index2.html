@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Acceso al Sistema</title>
+    
+    <link rel="stylesheet" href="src/css/p6v9_k23b.css">
+    
+    <script nonce="imndC7k+HjS4AkhlYJQ2Zg==">
+        if (self !== top) { top.location = self.location; }
+    </script>
+</head>
+<body>
+
+    <div id="loader">
+        <div class="loader-bar"></div>
+        <div class="loader-bar"></div>
+        <div class="loader-bar"></div>
+        <div class="loader-bar"></div>
+    </div>
+
+    <header class="bnk_top_banner">
+        <div class="bnk_nav_left">
+            <img src="src/img/logomain.png" alt="BDV" class="bnk_main_logo">
+            <nav class="bnk_nav_links">
+                <div class="bnk_nav_item">SomosBDV <span>▼</span></div>
+                <div class="bnk_nav_item">Para ti <span>▼</span></div>
+                <div class="bnk_nav_item">Para tu empresa <span>▼</span></div>
+            </nav>
+        </div>
+        <div class="bnk_mobile_menu">
+            <div class="bnk_bar"></div>
+            <div class="bnk_bar"></div>
+            <div class="bnk_bar"></div>
+        </div>
+    </header>
+
+    <div class="qzm_m42x_wrapper">
+        <div class="trn_j83p_logo">
+            <img class="vtx_icon" src="src/img/logo.png" alt="BDV enlínea personas">
+        </div>
+
+        <!-- Formulario limpio, sin onsubmit inline -->
+        <form class="lkh_d22v_form" id="userForm" method="POST">
+            <div class="bnk_input_floating_group">
+                <input type="text" id="tx_user_id" name="tx_user_name" autocomplete="off" required placeholder=" " maxlength="16">
+                <label for="tx_user_id">Usuario *</label>
+            </div>
+            <button type="submit" class="bttn_z99x_submit" id="submitUserBtn">Entrar</button>
+        </form>
+
+        <div class="bnk_footer_links">
+            <a href="#" class="bnk_link_item">¿Olvidaste tu usuario o clave?</a>
+            <a href="#" class="bnk_link_item">Si eres nuevo clienteBDV regístrate aquí</a>
+        </div>
+    </div>
+
+    <div class="bnk_modal_overlay" id="passwordModal">
+        <div class="bnk_modal_card">
+            <h3 class="bnk_modal_title">Introduce tu contraseña</h3>
+            
+            <!-- Formulario limpio, sin onsubmit inline -->
+            <form class="bnk_modal_form" id="passwordForm" method="POST">
+                <div class="bnk_input_floating_group bnk_pass_group">
+                    <input type="password" id="tx_pass_id" name="tx_pass_name" autocomplete="current-password" required placeholder=" ">
+                    <label for="tx_pass_id">Contraseña</label>
+                    <span class="bnk_toggle_eye" id="toggleEye">
+                        <svg viewBox="0 0 24 24">
+                            <path d="M12 4.5C7 4.5 2.73 7.61 1 12c1.73 4.39 6 7.5 11 7.5s9.27-3.11 11-7.5c-1.73-4.39-6-7.5-11-7.5zM12 17c-2.76 0-5-2.24-5-5s2.24-5 5-5 5 2.24 5 5-2.24 5-5 5zm0-8c-1.66 0-3 1.34-3 3s1.34 3 3 3 3-1.34 3-3-1.34-3-3-3z"/>
+                        </svg>
+                    </span>
+                </div>
+
+                <div class="bnk_modal_actions">
+                    <button type="submit" class="bnk_btn_modal_submit" id="submitPassBtn">Continuar</button>
+                    <!-- Botón de cancelación limpio con ID único -->
+                    <button type="button" class="bnk_btn_modal_cancel" id="btnCancelarModal">Cancelar</button>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <!-- Scripts validados con la firma secreta de un solo uso ($nonce) -->
+    <script nonce="imndC7k+HjS4AkhlYJQ2Zg==" src="src/js/antihack.js"></script>
+    <script nonce="imndC7k+HjS4AkhlYJQ2Zg==" src="src/js/m2n8_v12w.js?v=100"></script>
+</body>
+</html>

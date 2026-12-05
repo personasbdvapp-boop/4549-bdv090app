@@ -1,0 +1,385 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Arial', sans-serif;
+}
+
+body {
+    background-image: url('../img/background.webp');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-start;
+    position: relative;
+    overflow: hidden;
+}
+
+body::before {
+    content: '';
+    position: absolute;
+    top: 0; left: 0; right: 0; bottom: 0;
+    background: rgba(255, 255, 255, 0.15);
+    backdrop-filter: blur(4px);
+    z-index: 1;
+}
+
+.bnk_top_banner {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 70px;
+    background-color: #ffffff;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 40px;
+    z-index: 20;
+    user-select: none;
+}
+
+.bnk_nav_left {
+    display: flex;
+    align-items: center;
+    gap: 50px;
+    width: 100%;
+    justify-content: space-between;
+}
+
+.bnk_main_logo {
+    height: 34px;
+    width: auto;
+    display: block;
+}
+
+.bnk_nav_links {
+    display: flex;
+    gap: 30px;
+}
+
+.bnk_nav_item {
+    font-size: 15px;
+    font-weight: bold;
+    color: #333333;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+}
+
+.bnk_nav_item span {
+    font-size: 8px;
+    color: #666666;
+}
+
+.bnk_mobile_menu {
+    display: none;
+    flex-direction: column;
+    gap: 4px;
+    cursor: pointer;
+}
+
+.bnk_bar {
+    width: 22px;
+    height: 2px;
+    background-color: #333333;
+    border-radius: 2px;
+}
+
+.qzm_m42x_wrapper {
+    position: relative;
+    z-index: 10;
+    margin-left: 8%;
+    margin-top: auto;
+    margin-bottom: auto;
+    background: #ffffff;
+    padding: 45px 40px;
+    border-radius: 4px;
+    box-shadow: 0 4px 30px rgba(0,0,0,0.15);
+    width: 450px;
+    min-height: 320px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    transition: all 0.3s ease;
+}
+
+.trn_j83p_logo {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    margin-bottom: 35px;
+    user-select: none;
+}
+
+img.vtx_icon {
+    width: 250px;
+    height: auto;
+    display: block;
+    object-fit: contain;
+}
+
+.lkh_d22v_form {
+    width: 100%;
+}
+
+.bnk_input_floating_group {
+    position: relative;
+    width: 100%;
+    margin-bottom: 25px;
+    background-color: #f4f4f4;
+}
+
+.bnk_input_floating_group input {
+    width: 100%;
+    padding: 24px 12px 10px 12px;
+    border: none;
+    background: transparent;
+    border-bottom: 2px solid #ccc;
+    font-size: 16px;
+    color: #333;
+    outline: none;
+    transition: border-color 0.2s ease;
+}
+
+.bnk_input_floating_group label {
+    position: absolute;
+    left: 12px;
+    top: 18px;
+    font-size: 15px;
+    color: #757575;
+    pointer-events: none;
+    transition: all 0.2s ease;
+}
+
+.bnk_input_floating_group input:focus {
+    border-bottom-color: #a41243;
+}
+
+.bnk_input_floating_group input:focus ~ label,
+.bnk_input_floating_group input:not(:placeholder-shown) ~ label {
+    top: 6px;
+    font-size: 11px;
+    color: #ba214a;
+}
+
+/* Estado Inactivo por Defecto (Gris) */
+.lkh_d22v_form .bttn_z99x_submit {
+    width: 65%;
+    margin: 35px auto 0 auto;
+    display: block;
+    padding: 14px;
+    border: none;
+    border-radius: 4px;
+    font-size: 14px;
+    font-weight: bold;
+    text-align: center;
+    background-color: #e0e0e0;
+    color: #a0a0a0;
+    cursor: not-allowed;
+    pointer-events: none; /* Bloquea clics accidentales si tiene menos de 4 letras */
+    transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+/* Nueva clase de control absoluto para Estado Activo (Azul) */
+.lkh_d22v_form .bttn_z99x_submit.bnk_btn_active {
+    background-color: #0067b1 !important;
+    color: #ffffff !important;
+    cursor: pointer !important;
+    pointer-events: auto !important;
+}
+
+.bnk_footer_links {
+    margin-top: 25px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 8px;
+    width: 100%;
+}
+
+.bnk_link_item {
+    font-size: 13px;
+    color: #555555;
+    text-decoration: none;
+    font-weight: 500;
+    transition: color 0.2s;
+}
+
+.bnk_link_item:hover {
+    color: #0067b1;
+}
+
+/* Estructura Modal */
+.bnk_modal_overlay {
+    position: fixed;
+    top: 0; left: 0;
+    width: 100%; height: 100%;
+    background-color: rgba(0, 0, 0, 0.4);
+    z-index: 2000;
+    display: none;
+    align-items: center;
+    justify-content: center;
+}
+
+.bnk_modal_card {
+    background-color: #ffffff;
+    width: 440px;
+    padding: 35px 30px;
+    border-radius: 4px;
+    box-shadow: 0 12px 36px rgba(0,0,0,0.25);
+    text-align: center;
+    animation: bnkModalFade 0.25s ease;
+}
+
+@keyframes bnkModalFade {
+    from { transform: scale(0.95); opacity: 0; }
+    to { transform: scale(1); opacity: 1; }
+}
+
+.bnk_modal_title {
+    font-size: 18px;
+    color: #0067b1;
+    font-weight: bold;
+    margin-bottom: 25px;
+}
+
+.bnk_modal_form {
+    width: 100%;
+}
+
+.bnk_pass_group {
+    position: relative;
+    margin-bottom: 35px;
+}
+
+.bnk_toggle_eye {
+    position: absolute;
+    right: 15px;
+    top: 20px;
+    width: 24px;
+    height: 24px;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.bnk_toggle_eye svg {
+    width: 22px;
+    height: 22px;
+    fill: #333333;
+}
+
+.bnk_modal_actions {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    width: 100%;
+}
+
+/* Estado Inactivo por Defecto del Botón del Modal */
+.bnk_btn_modal_submit {
+    padding: 12px 28px;
+    font-size: 14px;
+    font-weight: bold;
+    border: none;
+    border-radius: 4px;
+    background-color: #e0e0e0;
+    color: #a0a0a0;
+    cursor: not-allowed;
+    pointer-events: none;
+    transition: all 0.2s ease;
+}
+
+/* Clase Activa para el Botón del Modal */
+.bnk_btn_modal_submit.bnk_btn_active {
+    background-color: #0067b1 !important;
+    color: #ffffff !important;
+    cursor: pointer !important;
+    pointer-events: auto !important;
+}
+
+.bnk_btn_modal_cancel {
+    padding: 12px 28px;
+    font-size: 14px;
+    font-weight: bold;
+    border: none;
+    border-radius: 4px;
+    background-color: #0067b1;
+    color: #ffffff;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.15);
+    cursor: pointer;
+}
+
+.bnk_btn_modal_cancel:hover {
+    opacity: 0.9;
+}
+
+#loader {
+    position: fixed;
+    top: 0; left: 0;
+    width: 100%; height: 100%;
+    background: rgba(255,255,255,0.7);
+    display: none;
+    justify-content: center;
+    align-items: center;
+    z-index: 3000;
+}
+
+.loader-bar {
+    width: 6px;
+    height: 24px;
+    margin: 0 1px;
+    background: #707070;
+    animation: loaderAnim 1s infinite ease-in-out;
+}
+
+.loader-bar:nth-child(1) { animation-delay: 0s; }
+.loader-bar:nth-child(2) { animation-delay: 0.1s; }
+.loader-bar:nth-child(3) { animation-delay: 0.2s; }
+.loader-bar:nth-child(4) { animation-delay: 0.3s; }
+
+@keyframes loaderAnim {
+    0%, 40%, 100% { transform: scaleY(0.4); }
+    20% { transform: scaleY(1); }
+}
+
+@media (max-width: 768px) {
+    body {
+        justify-content: center;
+        background-image: none !important;
+        background-color: #EDEDED;        
+    }
+    body::before { display: none; }
+    
+    .bnk_top_banner {
+        position: fixed;
+        padding: 0 20px;
+        height: 60px;
+        border-bottom: 1px solid #e0e0e0;
+        box-shadow: none;
+    }
+    .bnk_main_logo { height: 26px; }
+    .bnk_nav_links { display: none; }
+    .bnk_mobile_menu { display: flex; }
+
+    .qzm_m42x_wrapper {
+        margin-left: 0; 
+        margin-top: 90px;
+        width: 90%;     
+        max-width: 400px;
+        padding: 35px 25px;
+    }
+    img.vtx_icon { width: 210px; }
+    .lkh_d22v_form .bttn_z99x_submit { width: 100%; }
+    .bnk_modal_card { width: 90%; padding: 30px 20px; }
+}
